@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emanuel Alonso | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">EA</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Cambiar tema">☾</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Desarrollador web en formacion</p>
+        <h1>Emanuel Alonso</h1>
+        <p class="hero-text">
+          Creo interfaces modernas, claras y funcionales con HTML, CSS y JavaScript.
+          Esta es una muestra de portafolio lista para personalizar con tus proyectos reales.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#proyectos">Ver proyectos</a>
+          <a class="button secondary" href="#contacto">Contactar</a>
+        </div>
+      </div>
+      <aside class="profile-card reveal" aria-label="Resumen profesional">
+        <div class="avatar">EA</div>
+        <p class="status">Disponible para practicas y proyectos freelance</p>
+        <div class="quick-stats">
+          <span><strong>3+</strong> proyectos demo</span>
+          <span><strong>HTML</strong> CSS JS</span>
+          <span><strong>MX</strong> remoto</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="proyectos">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Trabajo destacado</p>
+        <h2>Proyectos</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-number">01</span>
+            <span class="pill">Frontend</span>
+          </div>
+          <h3>Dashboard de tareas</h3>
+          <p>Interfaz responsive para organizar actividades, prioridades y progreso diario.</p>
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS Grid</span>
+            <span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-number">02</span>
+            <span class="pill">UI</span>
+          </div>
+          <h3>Landing de producto</h3>
+          <p>Pagina de presentacion con secciones limpias, llamados a la accion y animaciones suaves.</p>
+          <div class="tags">
+            <span>Responsive</span>
+            <span>Accesible</span>
+            <span>SEO basico</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <span class="project-number">03</span>
+            <span class="pill">Web app</span>
+          </div>
+          <h3>Calculadora interactiva</h3>
+          <p>Aplicacion simple para practicar eventos, validacion y actualizacion dinamica del DOM.</p>
+          <div class="tags">
+            <span>DOM</span>
+            <span>Eventos</span>
+            <span>UX</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split" id="habilidades">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Stack principal</p>
+        <h2>Habilidades</h2>
+        <p>Me enfoco en construir experiencias web ordenadas, rapidas y faciles de usar.</p>
+      </div>
+      <div class="skills-list reveal">
+        <div class="skill">
+          <span>HTML semantico</span>
+          <strong>90%</strong>
+        </div>
+        <div class="bar"><span style="width: 90%"></span></div>
+        <div class="skill">
+          <span>CSS responsive</span>
+          <strong>85%</strong>
+        </div>
+        <div class="bar"><span style="width: 85%"></span></div>
+        <div class="skill">
+          <span>JavaScript</span>
+          <strong>78%</strong>
+        </div>
+        <div class="bar"><span style="width: 78%"></span></div>
+        <div class="skill">
+          <span>Diseno UI</span>
+          <strong>80%</strong>
+        </div>
+        <div class="bar"><span style="width: 80%"></span></div>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Camino profesional</p>
+        <h2>Experiencia</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span>2026</span>
+          <div>
+            <h3>Portafolio personal</h3>
+            <p>Creacion de proyectos web de practica para mostrar habilidades en estructura, estilos e interactividad.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <span>2025</span>
+          <div>
+            <h3>Aprendizaje frontend</h3>
+            <p>Practica con componentes, layouts responsivos, formularios y fundamentos de JavaScript moderno.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacto">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">Hablemos</p>
+        <h2>Construyamos algo claro, moderno y util.</h2>
+        <p>Este bloque puede conectarse despues a correo, WhatsApp, GitHub o LinkedIn.</p>
+        <form class="contact-form">
+          <label>
+            Nombre
+            <input type="text" name="name" placeholder="Tu nombre">
+          </label>
+          <label>
+            Mensaje
+            <textarea name="message" rows="4" placeholder="Cuentame sobre tu proyecto"></textarea>
+          </label>
+          <button class="button primary" type="submit">Enviar demo</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Emanuel Alonso. Portafolio de muestra.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
