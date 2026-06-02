@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caso de estudio | Emanuel Alonso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegacion principal">
+      <a class="brand" href="index.html" aria-label="Volver al portafolio">EA</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html#proyectos">Proyectos</a>
+        <a href="index.html#habilidades">Habilidades</a>
+        <a href="index.html#contacto">Contacto</a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Cambiar tema">Tema</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="case-hero">
+      <div class="case-copy reveal">
+        <p class="eyebrow">Caso de estudio</p>
+        <h1>Dashboard de tareas</h1>
+        <p class="hero-text">
+          Vista relacionada al portafolio para explicar un proyecto con objetivo,
+          proceso, tecnologias y resultados de forma clara.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="index.html#contacto">Solicitar proyecto</a>
+          <a class="button secondary" href="index.html">Volver al portafolio</a>
+        </div>
+      </div>
+
+      <div class="case-preview reveal" aria-label="Vista previa del dashboard">
+        <div class="preview-top">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="preview-layout">
+          <aside>
+            <span></span>
+            <span></span>
+            <span></span>
+          </aside>
+          <section>
+            <div class="preview-card large"></div>
+            <div class="preview-row">
+              <div class="preview-card"></div>
+              <div class="preview-card"></div>
+            </div>
+            <div class="preview-list">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section case-grid">
+      <article class="detail-card reveal">
+        <span class="pill">Objetivo</span>
+        <h2>Organizar trabajo diario</h2>
+        <p>El proyecto busca mostrar tareas, prioridades y avance en una interfaz limpia que funciona bien en computadora y celular.</p>
+      </article>
+      <article class="detail-card reveal">
+        <span class="pill">Rol</span>
+        <h2>Diseno y frontend</h2>
+        <p>La propuesta incluye estructura semantica, estilos responsive, interacciones simples y una experiencia visual consistente.</p>
+      </article>
+      <article class="detail-card reveal">
+        <span class="pill">Resultado</span>
+        <h2>Interfaz lista para demo</h2>
+        <p>Una base presentable para agregar datos reales, filtros, estados de tarea y conexion con almacenamiento o una API.</p>
+      </article>
+    </section>
+
+    <section class="section process-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Proceso</p>
+        <h2>Como se construyo</h2>
+      </div>
+      <div class="process-list">
+        <article class="process-step reveal">
+          <strong>01</strong>
+          <h3>Investigacion rapida</h3>
+          <p>Definir que informacion debe ver primero el usuario: tareas, prioridad y avance.</p>
+        </article>
+        <article class="process-step reveal">
+          <strong>02</strong>
+          <h3>Layout responsive</h3>
+          <p>Crear una cuadricula adaptable con tarjetas legibles y jerarquia visual clara.</p>
+        </article>
+        <article class="process-step reveal">
+          <strong>03</strong>
+          <h3>Interaccion</h3>
+          <p>Agregar animaciones, botones y estados que hagan la experiencia mas fluida.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Emanuel Alonso. Caso de estudio de muestra.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
